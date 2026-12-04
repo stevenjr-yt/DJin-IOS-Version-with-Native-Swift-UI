@@ -32,7 +32,7 @@ struct WaveShape: Shape {
 }
 
 struct SplashView: View {
-    let onFinished: () -> Unit
+    let onFinished: () -> Void
 
     @State private var phase: CGFloat = 0
     @State private var logoScale: CGFloat = 0.72
